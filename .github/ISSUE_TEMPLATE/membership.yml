@@ -1,0 +1,53 @@
+name: "Apply to join · 申请加入 H3C AI Club"
+description: "Request membership with your GitHub account. 公开申请，请勿填写个人或内部信息。"
+title: "[Join] H3C AI Club"
+body:
+  - type: markdown
+    attributes:
+      value: |
+        **公开申请 · Public application**
+
+        请用希望加入的 GitHub 账号提交，系统会显示你的用户名。标题可补充感兴趣的技术方向，正文用中文或英文均可。
+        请勿填写真实姓名、工号、联系方式、客户信息、内部链接、设备配置或凭据。
+
+        Sign in with the account you want to use. Your GitHub username and answers will be public. Reply in English or Chinese. Leave out personal, customer and internal information.
+  - type: dropdown
+    id: interests
+    attributes:
+      label: "技术兴趣 · Technical interests"
+      multiple: true
+      options:
+        - AI 辅助开发 / AI-assisted development
+        - 网络自动化 / Network automation
+        - 知识管理 / Knowledge management
+        - Demo 设备管理 / Demo equipment management
+        - 其他 / Other
+    validations:
+      required: true
+  - type: textarea
+    id: motivation
+    attributes:
+      label: "申请原因 · Why would you like to join?"
+      description: "你想解决什么问题？请用一两句话概括。What would you like to explore or improve?"
+      placeholder: "例如，希望了解如何在借出设备时自动核对配件。"
+    validations:
+      required: true
+  - type: textarea
+    id: participation
+    attributes:
+      label: "参与方式 · How would you like to take part?"
+      description: "可以从学习、反馈、测试或分享案例开始。Learning, feedback, testing and sharing examples are all welcome."
+    validations:
+      required: true
+  - type: checkboxes
+    id: privacy
+    attributes:
+      label: "提交确认 · Before submitting"
+      options:
+        - label: "我了解此申请公开可见，未包含敏感信息，并会保护私有项目资料。I understand this application is public, have omitted sensitive details and will keep private project materials confidential."
+          required: true
+  - type: markdown
+    attributes:
+      value: |
+        管理员会人工审核。通过后，请在 7 天内接受 GitHub 邀请。
+        An owner reviews each request. If approved, accept the GitHub invitation within 7 days.
